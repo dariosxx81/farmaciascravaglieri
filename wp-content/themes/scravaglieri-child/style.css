@@ -3089,6 +3089,19 @@ body:not([class*=elementor-page-]) .site-main,
   box-shadow: var(--scrav-shadow-md);
 }
 
+.scrav-team-lead-card > p:empty,
+.scrav-team-lead-card > br {
+  display: none;
+}
+
+.scrav-team-lead-card > img {
+  grid-column: 1;
+}
+
+.scrav-team-lead-card > div {
+  grid-column: 2;
+}
+
 .scrav-team-lead-card img {
   width: 100%;
   aspect-ratio: 3 / 2;
@@ -3195,6 +3208,10 @@ body:not([class*=elementor-page-]) .site-main,
   .scrav-team-grid,
   .scrav-pillars-grid {
     grid-template-columns: 1fr;
+  }
+  .scrav-team-lead-card > img,
+  .scrav-team-lead-card > div {
+    grid-column: auto;
   }
 }
 
