@@ -311,6 +311,11 @@ a:hover {
   border-top: 1px solid var(--scrav-border);
   padding: 20px 0;
   box-shadow: var(--scrav-shadow-md);
+  max-height: calc(100vh - 80px);
+  max-height: calc(100dvh - 80px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
 }
 
 .scrav-mobile-drawer.is-open {
